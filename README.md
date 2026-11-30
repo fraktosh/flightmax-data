@@ -2,31 +2,32 @@
 
 **🟠 Last run blocked by Google (backing off)**
 
-Updated 2026-11-30 03:49 UTC
+Updated 2026-11-30 03:52 UTC
 
 | | |
 |---|---|
-| Last run | 3 min ago: 0 ok, 0 empty, 8 errors |
+| Last run | 2 min ago: 0 ok, 0 empty, 8 errors |
 | Searches, last 24 h | 1,923 |
 | Searches, total | 372,007 |
-| Blocks, last 24 h | 49 |
+| Blocks, last 24 h | 50 |
 | Running for | 67.3 days |
 | Routes in rotation | 861 |
 | Routes with data | 25,051 |
 | Routes skipped (no fares) | 2,326 |
-| Pass progress | cycle 127, 547 / 861 |
+| Pass progress | cycle 127, 555 / 861 |
 | Request delay | 20.0 s |
 
 Searches per hour, last 24 h:
 
 ```
-▃▂▅▄▄▃▃▃▄▁▃▄▅▅█▆▆▇▄▅█▅▆▄
+▃▃▅▄▄▃▃▃▄▁▃▄▅▅█▆▆▇▄▅█▅▆▄
 ```
 
 ## Recent runs
 
 | Started (UTC) | Min | OK | Empty | Err | Blocked |
 |---|--:|--:|--:|--:|:-:|
+| 11-30 03:50 | 1.9 | 0 | 0 | 8 | ⛔ |
 | 11-30 03:47 | 2.5 | 0 | 0 | 8 | ⛔ |
 | 11-30 03:44 | 2.4 | 0 | 0 | 8 | ⛔ |
 | 11-30 03:39 | 3.7 | 2 | 0 | 9 | ⛔ |
@@ -38,4 +39,3 @@ Searches per hour, last 24 h:
 | 11-30 01:14 | 24.3 | 56 | 0 | 2 |  |
 | 11-30 00:49 | 24.3 | 48 | 0 | 4 |  |
 | 11-30 00:24 | 24.4 | 43 | 0 | 17 |  |
-| 11-30 00:21 | 2.1 | 0 | 0 | 8 | ⛔ |
