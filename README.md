@@ -2,31 +2,32 @@
 
 **🟡 Recovering: blocked earlier today**
 
-Updated 2026-12-03 22:01 UTC
+Updated 2026-12-03 22:26 UTC
 
 | | |
 |---|---|
-| Last run | 25 min ago: 60 ok, 4 empty, 7 errors |
-| Searches, last 24 h | 2,929 |
-| Searches, total | 382,719 |
+| Last run | 24 min ago: 47 ok, 7 empty, 19 errors |
+| Searches, last 24 h | 2,913 |
+| Searches, total | 382,773 |
 | Blocks, last 24 h | 24 |
 | Running for | 71.0 days |
 | Routes in rotation | 861 |
 | Routes with data | 25,051 |
 | Routes skipped (no fares) | 2,324 |
-| Pass progress | cycle 144, 707 / 861 |
+| Pass progress | cycle 144, 780 / 861 |
 | Request delay | 20.0 s |
 
 Searches per hour, last 24 h:
 
 ```
-▆▆▇▃▄▅▅▄▃█▅▄▆▅▄▃▄▄▇▅▆█▆▅
+▆▅▆▂▆▅▅▃▃▇▅▄▅▄▆▃▄▄█▆▆█▅▅
 ```
 
 ## Recent runs
 
 | Started (UTC) | Min | OK | Empty | Err | Blocked |
 |---|--:|--:|--:|--:|:-:|
+| 12-03 22:02 | 24.3 | 47 | 7 | 19 |  |
 | 12-03 21:36 | 24.4 | 60 | 4 | 7 |  |
 | 12-03 21:11 | 24.5 | 40 | 10 | 22 |  |
 | 12-03 20:46 | 24.6 | 58 | 4 | 12 |  |
@@ -38,4 +39,3 @@ Searches per hour, last 24 h:
 | 12-03 18:14 | 24.4 | 69 | 0 | 3 |  |
 | 12-03 17:49 | 24.4 | 58 | 12 | 3 |  |
 | 12-03 17:24 | 24.7 | 43 | 14 | 16 |  |
-| 12-03 16:59 | 24.3 | 66 | 4 | 4 |  |
