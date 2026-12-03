@@ -4392,3 +4392,4 @@
 {"startedAt":"2026-12-03T10:55:33.316Z","minutes":2.5,"ok":0,"empty":0,"errors":8,"blocked":true,"activeRoutes":861,"delayMs":20000,"safeDelayMs":20000,"cycle":142,"cursor":533,"workers":1}
 {"startedAt":"2026-12-03T10:58:51.041Z","minutes":24.4,"ok":55,"empty":5,"errors":12,"blocked":false,"activeRoutes":861,"delayMs":20000,"safeDelayMs":20000,"cycle":142,"cursor":605,"workers":1}
 {"startedAt":"2026-12-03T11:23:58.642Z","minutes":10.3,"ok":10,"empty":4,"errors":15,"blocked":true,"activeRoutes":861,"delayMs":20000,"safeDelayMs":20000,"cycle":142,"cursor":634,"workers":1}
+{"startedAt":"2026-12-03T11:34:58.591Z","minutes":24.4,"ok":48,"empty":3,"errors":21,"blocked":false,"activeRoutes":861,"delayMs":20000,"safeDelayMs":20000,"cycle":142,"cursor":706,"workers":1}
