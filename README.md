@@ -1,32 +1,33 @@
 # Fare collector status
 
-**🟠 Last run blocked by Google (backing off)**
+**🟡 Recovering: blocked earlier today**
 
-Updated 2026-12-06 23:06 UTC
+Updated 2026-12-06 23:31 UTC
 
 | | |
 |---|---|
-| Last run | 24 min ago: 30 ok, 1 empty, 39 errors |
-| Searches, last 24 h | 2,339 |
-| Searches, total | 390,785 |
+| Last run | 25 min ago: 41 ok, 8 empty, 24 errors |
+| Searches, last 24 h | 2,340 |
+| Searches, total | 390,834 |
 | Blocks, last 24 h | 47 |
 | Running for | 74.1 days |
 | Routes in rotation | 861 |
 | Routes with data | 25,051 |
 | Routes skipped (no fares) | 2,325 |
-| Pass progress | cycle 158, 532 / 861 |
+| Pass progress | cycle 158, 605 / 861 |
 | Request delay | 20.0 s |
 
 Searches per hour, last 24 h:
 
 ```
-▇▄▄▆▃▅▅▄▅▆▂▂▄▇▂▆▅▅▇▆▇█▆▅
+▆▄▄▆▄▅▄▃▆▅▁▄▃▆▄▆▅▅█▆▆█▆▄
 ```
 
 ## Recent runs
 
 | Started (UTC) | Min | OK | Empty | Err | Blocked |
 |---|--:|--:|--:|--:|:-:|
+| 12-06 23:07 | 24.5 | 41 | 8 | 24 |  |
 | 12-06 22:42 | 24 | 30 | 1 | 39 | ⛔ |
 | 12-06 22:17 | 24.4 | 55 | 2 | 11 |  |
 | 12-06 21:52 | 24.4 | 54 | 3 | 15 |  |
@@ -38,4 +39,3 @@ Searches per hour, last 24 h:
 | 12-06 19:43 | 24.4 | 57 | 11 | 4 |  |
 | 12-06 19:17 | 24.5 | 49 | 13 | 6 |  |
 | 12-06 18:52 | 24.4 | 51 | 6 | 5 |  |
-| 12-06 18:27 | 24.7 | 61 | 1 | 6 |  |
